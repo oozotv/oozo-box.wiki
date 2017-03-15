@@ -16,7 +16,10 @@
 
 OOZO's exclusive technology is able to keep the content on display even if the internet is down. OOZO.tv syncs your content and makes sure your screen never goes blank. The Player Self Recovery manages the connection and updates the content automatically when the internet is back on.
 
-## Need help getting your Raspberry Pi kit, use one of the following referred reseller:
+<h3 align="center">
+  Need help getting your Raspberry Pi kit, use one of the following referred reseller:
+</h3>
+
 
 * Europe: [RS Components](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8968660/) 
 * US/Canada: [Amazon](https://www.amazon.com/CanaKit-Raspberry-Micro-Supply-Listed/dp/B01C6FFNY4/ref=sr_1_2?s=pc&ie=UTF8&qid=1489387914&sr=1-2-spons&keywords=raspberry+pi+3&psc=1)
