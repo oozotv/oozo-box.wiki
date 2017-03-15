@@ -1,9 +1,10 @@
 <p align="center">
   <img width="256" height="256" src="https://s3.amazonaws.com/oozopi-releases/256.png">
 </p>
-<p align="center">
-Wellcome to OOZO.tv Wiki!
-</p>
+
+<h1 align="center">
+  Wellcome to OOZOtv Wiki!
+</h1>
 
 # OOZO.tv Raspberry Pi support
 ## Offline protection for unstable connectivity
