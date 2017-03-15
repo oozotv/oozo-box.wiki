@@ -3,7 +3,7 @@
 </p>
 
 <center>
-  <img width="256" height="256" src="https://s3.amazonaws.com/oozopi-releases/256.png">
+  <img align="center" width="256" height="256" src="https://s3.amazonaws.com/oozopi-releases/256.png">
 </center>
 
 ##  What You Will Need
