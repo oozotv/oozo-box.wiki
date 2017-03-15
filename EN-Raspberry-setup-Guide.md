@@ -4,15 +4,15 @@
 
 ##  What You Will Need
 
-* A Raspberry Pi 3 model B
+* Raspberry Pi 3 model B
 
-* A 8GB or larger SD card. The speed class of the card matters - class 10 card or above is the way to go
+* 8GB or larger SD card. The speed class of the card matters - class 10 card or above is the way to go
 
-* An internet link with 2Mb/s or more (more is better)
+* Internet link with 2Mb/s or more (more is better)
 
-* An Microsd adapter
+* Microsd adapter
 
-* A [OOZOtv](https://app.oozo.tv/register) account
+* [OOZOtv](https://app.oozo.tv/register) account
 
 * HDMI Display
 
