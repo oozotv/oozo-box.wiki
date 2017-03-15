@@ -8,16 +8,6 @@
   Wellcome to OOZOtv Wiki!
 </h1>
 
-<h2 align="center">
-  OOZO.tv Raspberry Pi support
-</h2>
-
-<h3 align="center">
-  Offline protection for unstable connectivity
-</h3>
-
-OOZO's exclusive technology is able to keep the content on display even if the internet is down. OOZO.tv syncs your content and makes sure your screen never goes blank. The Player Self Recovery manages the connection and updates the content automatically when the internet is back on.
-
 <h3 align="center">
   Need help getting your Raspberry Pi kit, use one of the following referred reseller:
 </h3>
