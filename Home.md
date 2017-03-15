@@ -20,7 +20,8 @@ OOZO's exclusive technology is able to keep the content on display even if the i
   Need help getting your Raspberry Pi kit, use one of the following referred reseller:
 </h3>
 
-
+<p align="center">
 * Europe: [RS Components](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/8968660/) 
 * US/Canada: [Amazon](https://www.amazon.com/CanaKit-Raspberry-Micro-Supply-Listed/dp/B01C6FFNY4/ref=sr_1_2?s=pc&ie=UTF8&qid=1489387914&sr=1-2-spons&keywords=raspberry+pi+3&psc=1)
 * ASIA: [Element14](http://cn.element14.com/buy-raspberry-pi?rd=raspberry+pi&selectedCategoryId=&categoryNameResp=All&searchView=table)
+</p>
