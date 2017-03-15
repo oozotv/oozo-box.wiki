@@ -45,8 +45,8 @@
 
 * Plugue o mesmo em seu display HDMI
 
-###### Se voce tem um cabo de rede disponível, plugue ele no seu Raspberry Pi
-###### Se não tiver, não tem problema, temos suporte a WIFI
+``````Se voce tem um cabo de rede disponível, plugue ele no seu Raspberry Pi, se não tiver, não tem problema, temos suporte a WIFI``````
+
 
 * Plugue o cabo de força (Fonte) no Raspberry Pi
 
