@@ -21,6 +21,7 @@
 ##  Downloading the softwares
 
 * [Download](https://s3.amazonaws.com/oozopi-releases/oozobox.zip) OOZOtv *.img*
+
 * [Download](https://etcher.io/) Etcher (It runs on OSX, Windows and Linux)
 
 
