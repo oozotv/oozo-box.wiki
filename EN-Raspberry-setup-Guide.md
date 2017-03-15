@@ -46,8 +46,8 @@
 
 * Plug your Raspberry Pi in your HDMI Display
 
-`````If you have an ethernet cable available, plug it in to your Raspberry pi`````
-`````If not, dont worry, we have WIFI support!`````
+`````If you have an ethernet cable available, plug it in to your Raspberry pi
+If not, dont worry, we have WIFI support!`````
 
 * Insert the power cord
 
