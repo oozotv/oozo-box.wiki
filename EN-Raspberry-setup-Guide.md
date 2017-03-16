@@ -12,7 +12,7 @@
 
 * MicroSD adapter
 
-* [OOZO.tv account](https://app.oozo.tv/register)
+* [OOZO.tv](https://app.oozo.tv/register) account
 
 * HDMI Display
 
