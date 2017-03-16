@@ -5,7 +5,7 @@
 </p>
 
 <h1 align="center">
-  Wellcome to OOZOtv Wiki!
+  Welcome to OOZO.tv Wiki!
 </h1>
 
 <h4 align="center">
