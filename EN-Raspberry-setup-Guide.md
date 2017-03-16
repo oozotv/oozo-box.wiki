@@ -10,9 +10,9 @@
 
 * Internet link with 2Mb/s or more (more is better)
 
-* Microsd adapter
+* MicroSD adapter
 
-* [OOZOtv](https://app.oozo.tv/register) account
+* [OOZO.tv account](https://app.oozo.tv/register)
 
 * HDMI Display
 
@@ -20,9 +20,9 @@
 
 ##  Downloading the softwares
 
-* [Download](https://s3.amazonaws.com/oozopi-releases/oozobox.zip) OOZOtv *.img*
+* [Download OOZOtv *.img*](https://s3.amazonaws.com/oozopi-releases/oozobox.zip)
 
-* [Download](https://etcher.io/) Etcher (It runs on OSX, Windows and Linux)
+* [Download Etcher ](https://etcher.io/) (It runs on OSX, Windows and Linux)
 
 
 ##  Baking the SD Card
@@ -47,12 +47,12 @@
 * Plug your Raspberry Pi in your HDMI Display
 
 
-``````If you have an ethernet cable available, plug it in to your Raspberry pi. If not, dont worry, we have WIFI support!``````
+``````If you have an ethernet cable available, plug it in to your Raspberry pi. If not, don't worry, We have WI-FI support!``````
 
 
 * Insert the power cord
 
-* If you plugged an ethernet cable: The raspberry pi will bot in to an activation screen, just follow the steps
-* If you will use wifi: The raspberry pi will boot in to an wifi selection screen. Plug in your USB mouse and keyboard, select your wifi, type in your password and connect. After this the raspberry pi will boot in to an activation screen. Follow the steps to activate.
+* If you plugged an ethernet cable: The Raspberry Pi will boot in to an activation screen, just follow the steps
+* If you will use WI-FI: The Raspberry Pi will boot in to an WI-FI selection screen. Plug in your USB mouse and keyboard, select your WI-FI, type in your password and connect. After this the Raspberry Pi will boot in to an activation screen. Follow the steps to activate.
 
-![activation](https://s3.amazonaws.com/oozopi-releases/activationscreen.png)
+![activation](https://s3.amazonaws.com/oozopi-releases/activationscreen.png)R
