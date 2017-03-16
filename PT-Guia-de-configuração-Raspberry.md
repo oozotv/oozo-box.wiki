@@ -51,6 +51,6 @@
 * Plugue o cabo de força (Fonte) no Raspberry Pi
 
 * Se você plugou um cabo de rede: O Raspberry Pi vai inicializar em uma tela de ativação. Siga as instruções para ativar.
-* Se você vai utilizar o WI-FI: O Raspberry Pi vai inicializar em uma tela de seleção de redes sem fio. Plugue o teclado e o mouse USB, selecione a rede desejada e conecte. Após alguns segundos seu Raspberry Pi irá inicializar em uma tela de ativação, siga as instruções para ativar.
+* Se você vai utilizar o WI-FI: O Raspberry Pi vai inicializar em uma tela de seleção de redes sem fio. Plugue o teclado e o mouse USB, selecione a rede desejada e conecte. Após alguns segundos seu Raspberry Pi irá abrir a tela de ativação, siga as instruções para ativar.
 
 ![activation](https://s3.amazonaws.com/oozopi-releases/activationscreen.png)
