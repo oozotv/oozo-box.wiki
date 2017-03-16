@@ -55,4 +55,4 @@
 * If you plugged an ethernet cable: The Raspberry Pi will boot in to an activation screen, just follow the steps
 * If you will use WI-FI: The Raspberry Pi will boot in to an WI-FI selection screen. Plug in your USB mouse and keyboard, select your WI-FI, type in your password and connect. After this the Raspberry Pi will boot in to an activation screen. Follow the steps to activate.
 
-![activation](https://s3.amazonaws.com/oozopi-releases/activationscreen.png)R
+![activation](https://s3.amazonaws.com/oozopi-releases/activationscreen.png)
