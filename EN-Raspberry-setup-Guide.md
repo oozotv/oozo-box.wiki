@@ -22,7 +22,7 @@
 
 * [Download OOZOtv *.img*](https://s3.amazonaws.com/oozopi-releases/oozobox.zip)
 
-* [Download Etcher ](https://etcher.io/) (It runs on OSX, Windows and Linux)
+* [Download Etcher](https://etcher.io/) (It runs on OSX, Windows and Linux)
 
 
 ##  Baking the SD Card
