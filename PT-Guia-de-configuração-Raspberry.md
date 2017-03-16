@@ -39,7 +39,7 @@
 ###### Clique em Flash! e aguarde
   ![Etcher2](https://s3.amazonaws.com/oozopi-releases/etcher2.png)
 
-# inicializar e emparelhar
+# Inicializar e emparelhar
 
 * Insira seu cartão SD gravado no seu Raspberry Pi
 
