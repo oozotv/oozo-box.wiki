@@ -2,7 +2,7 @@
   <img width="256" height="256" src="https://s3.amazonaws.com/oozopi-releases/256.png">
 </p>
 
-##  O que vamos precisar
+##  O que você vai precisar
 
 * Raspberry Pi 3 model B
 
@@ -20,9 +20,9 @@
 
 ##  Baixando os softwares necessários
 
-* [Download](https://s3.amazonaws.com/oozopi-releases/oozobox.zip) OOZOtv *.img*
+* [Download OOZO.tv](https://s3.amazonaws.com/oozopi-releases/oozobox.zip) *.img*
 
-* [Download](https://etcher.io/) Etcher (Compatível com OSX, Windows e Linux)
+* [Download Etcher ](https://etcher.io/) (Compatível com OSX, Windows e Linux)
 
 ##  Gravando o cartão SD
 
@@ -45,12 +45,12 @@
 
 * Plugue o mesmo em seu display HDMI
 
-``````Se voce tem um cabo de rede disponível, plugue ele no seu Raspberry Pi, se não tiver, não tem problema, temos suporte a WIFI``````
+``````Se você tem um cabo de rede disponível, plugue ele no seu Raspberry Pi, se não tiver, não tem problema, temos suporte a WI-FI``````
 
 
 * Plugue o cabo de força (Fonte) no Raspberry Pi
 
-* Se voce plugou um cabo de rede no Raspberry Pi: O mesmo vai inicializar em uma tela de ativação. Siga as instruções para ativar.
-* Se voce vai usar o wifi: O Raspberry Pi vai inicializar em uma tela de seleção de redes sem fio. Plugue o teclado e o mouse USB, selecione a rede preferida e conecte. Após alguns segundos seu Raspberry Pi irá inicializar em uma tela de ativação, siga as instruções para ativar.
+* Se você plugou um cabo de rede: O Raspberry Pi vai inicializar em uma tela de ativação. Siga as instruções para ativar.
+* Se você vai utilizar o WI-FI: O Raspberry Pi vai inicializar em uma tela de seleção de redes sem fio. Plugue o teclado e o mouse USB, selecione a rede desejada e conecte. Após alguns segundos seu Raspberry Pi irá inicializar em uma tela de ativação, siga as instruções para ativar.
 
 ![activation](https://s3.amazonaws.com/oozopi-releases/activationscreen.png)
