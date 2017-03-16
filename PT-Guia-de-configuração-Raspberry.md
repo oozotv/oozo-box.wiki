@@ -12,7 +12,7 @@
 
 * Um adaptador de MicroSD
 
-* Uma conta na [OOZOtv](https://app.oozo.tv/register)
+* Uma conta na [OOZO.tv](https://app.oozo.tv/register)
 
 * Tela HDMI
 
