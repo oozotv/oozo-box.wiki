@@ -20,7 +20,7 @@
 
 ##  Downloading the softwares
 
-* [Download OOZOtv *.img*](https://s3.amazonaws.com/oozopi-releases/oozobox.zip)
+* [Download OOZOtv *.img*](http://go.oozo.tv/player)
 
 * [Download Etcher](https://etcher.io/) (It runs on OSX, Windows and Linux)
 
