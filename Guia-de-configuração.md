@@ -20,7 +20,7 @@
 
 ##  Baixando os softwares necessários
 
-* [Download OOZO.tv *.img*](https://s3.amazonaws.com/oozopi-releases/oozobox.zip) 
+* [Download OOZO.tv *.img*](http://go.oozo.tv/player) 
 
 * [Download Etcher ](https://etcher.io/) (Compatível com OSX, Windows e Linux)
 
