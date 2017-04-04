@@ -22,7 +22,7 @@
 
 * [Download OOZO.tv *.img*](http://go.oozo.tv/player) 
 
-* [Download Etcher ](https://etcher.io/) (Compatível com OSX, Windows e Linux)
+* [Download Etcher](https://etcher.io/) (Compatível com OSX, Windows e Linux)
 
 ##  Gravando o cartão SD
 
